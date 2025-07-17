@@ -2,7 +2,7 @@
 
 ![Proof HTML](https://github.com/S-T-U-Reach/demo-repository/actions/workflows/proof-html.yml/badge.svg)
 
-
+<a href="https://s-t-u-reach.github.io/demo-repository/">Visit</a>
 
 
 
